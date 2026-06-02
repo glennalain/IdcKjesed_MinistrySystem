@@ -1,0 +1,176 @@
+@import url(https://fonts.googleapis.com/css?family=Montserrat:400,700);
+
+html {
+  font-family: 'Montserrat', Arial, sans-serif;
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  color: #797878;
+  background: #F2F3EB;
+}
+#container {
+  border: solid 3px #474544;
+  max-width: 768px;
+  margin: 60px auto;
+  position: relative;
+}
+.underline {
+  border-bottom: solid 2px #474544;
+  margin: -0.512em auto;
+  width: 80px;
+}
+button {
+  overflow: visible;
+}
+button, select {
+  text-transform: none;
+}
+button, input, select, textarea {
+  color: #5A5A5A;
+  font: inherit;
+  margin: 0;
+}
+select {
+  background-image: url(flecha.png); /*aquí deberás escribir la ruta de la imagen que utilizarás como flecha del desplegable*/
+  background-repeat: no-repeat;
+  background-position: right center;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -o-appearance: none;
+  appearance: none; 
+}
+select::-ms-expand {
+  display: none; /*Evita que se muestre la flecha por defecto en versiones de IE*/
+}
+.formulario {
+  max-width: 580px;
+  margin: auto;
+}
+
+div h1 {
+  color: #474544;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 7px;
+  text-align: center;
+  text-transform: uppercase;
+}
+div h2 {
+  color: #474544;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 7px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.campo {
+  background-color: #ebebeb;
+  border: none;
+  -webkit-box-shadow: 0 5px 0 0 #d7d7d7;
+  box-shadow: 0 5px 0 0 #d7d7d7;
+  padding: 10px;
+  width: 100%;
+  box-sizing :border-box;
+  -webkit-box-sizing: border-box;
+  -ms-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -o-box-sizing: border-box;
+  -webkit-border-radius: 5px 5px 5px 5px;
+  border-radius: 5px 5px 5px 5px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  color: #666666;
+  height: 40px;
+  margin: 0 0 10px 0;
+}
+.titulo {
+  background-color: #ebebeb;
+  border: none;
+  -webkit-box-shadow: 0 5px 0 0 #d7d7d7;
+  box-shadow: 0 5px 0 0 #d7d7d7;
+  padding: 12px;
+  width: 100%;
+  box-sizing :border-box;
+  -webkit-box-sizing: border-box;
+  -ms-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -o-box-sizing: border-box;
+  -webkit-border-radius: 5px 5px 5px 5px;
+  border-radius: 5px 5px 5px 5px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  color: #1c3853;
+  height: 80px;
+  margin: 0 0 20px 0;
+}
+input[type="submit"] {
+  border: none;
+  background-color: #ea0023;
+  color: #FFF;
+  padding: 10px 30px 10px 30px;
+  -webkit-box-shadow: 0 5px 0 0 #b2272d;
+  box-shadow: 0 5px 0 0 #b2272d;
+  -webkit-border-radius: 5px 5px 5px 5px;
+  border-radius: 5px 5px 5px 5px;
+  font-size: 14px;
+  -webkit-transition: all 0.5s ease;
+  -moz-transition: all 0.5s ease;
+  -ms-transition: all 0.5s ease;
+  -o-transition: all 0.5s ease;
+  transition: all 0.5s ease;
+  margin: 10px 0 0 0;
+}
+input[type="submit"]:hover {
+  border: none;
+  background-color: #b2272d;
+  color: #FFF;
+  padding: 10px 30px 10px 30px;
+  -webkit-box-shadow: 0 5px 0 0 #891f27;
+  box-shadow: 0 5px 0 0 #891f27;
+  -webkit-border-radius: 5px 5px 5px 5px;
+  border-radius: 5px 5px 5px 5px;
+  font-size: 14px;
+  -webkit-transition: all 0.5s ease;
+  -moz-transition: all 0.5s ease;
+  -ms-transition: all 0.5s ease;
+  -o-transition: all 0.5s ease;
+  transition: all 0.5s ease;
+  margin: 10px 0 0 0;
+}
+@media only screen and (max-width: 480px) {
+  #container {
+    margin: 30px auto;
+    padding: 10px;
+    border-width: 2px;
+  }
+  .campo {
+    font-size: 12px;
+    height: 30px;
+  }
+  .titulo {
+    font-size: 14px;
+    height: 60px;
+  }
+  input[type="submit"] {
+    font-size: 12px;
+  }
+  div h1 {
+    color: #474544;
+    font-size: 20px;
+    font-weight: 350;
+    letter-spacing: 3px;
+    text-align: center;
+    text-transform: uppercase;
+  }
+  div h2 {
+    color: #474544;
+    font-size: 12px;
+    font-weight: 700350;
+    letter-spacing: 3px;
+    text-align: center;
+    text-transform: uppercase;
+  }
+}
